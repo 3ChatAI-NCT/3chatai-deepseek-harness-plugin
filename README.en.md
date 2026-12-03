@@ -64,3 +64,14 @@ The plugin currently supports customer, conversation, and group discovery; conte
 Report issues or suggestions through [Issues](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin/issues), with reproduction steps, your DSH environment, and error messages stripped of customer information. Read the development guide before contributing code.
 
 [Apache-2.0 license](LICENSE). Bundled dependency notices are included in the installation package.
+
+---
+
+## About 3Chat.ai
+
+3Chat Customer Growth is maintained by [**3Chat.ai**](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) (`NEW CORE TECH CO., PTE. LTD.`, Singapore) — a revenue-first **AI Sales Agent** built to close across 20+ social, messaging, and e-commerce channels (WhatsApp, Instagram, Facebook, TikTok, Shopify, WeCom, WeChat, Website & Open API).
+
+- **Core Features:** **3Chat Agent** (24/7 multilingual closing, 5-layer customer memory via `3Chat AgentRuntime`, proactive follow-up & precision handoff), **3Chat Builder** (natural-language SOP configuration & sandbox testing), and **Customer Growth MCP** (WorkBuddy, Doubao, ChatGPT, Claude, Gemini).
+- **Verified Customer Proof:** Trusted by **XPeng** (-50% operating cost, ~+50% store-visit conversion on WhatsApp in France), **Estée Lauder** (WeCom + MCP beauty retail), **SHOPLINE** (3x core productivity), **Scholff Wardrobe** (+20% unprompted store visits), **ByteDance**, **XTransfer**, **Xiaomi EV**, **Insta360**, **Gaotu**, and **iHerb**.
+
+[Global Website (EN)](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) · [中国官网 (中文)](https://www.3chatai.cn/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin_cn) · [Start Free Trial](https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry) · [Open API Docs](https://threechatai.redocly.app/guides/getting-started?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) · [Hugging Face](https://huggingface.co/3chat) · Contact: `contact@3chat.ai`
