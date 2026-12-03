@@ -1,6 +1,6 @@
 # 3Chat Customer Growth
 
-[中文](README.md) · [English](README.en.md)
+[中文](README.md) · [English](README.en.md) · [3Chat.ai Website](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) · [Start Free Trial](https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry) · [Open API Docs](https://threechatai.redocly.app/guides/getting-started?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin)
 
 3Chat Customer Growth is an open-source plugin for DeepSeek Harness. Run customer outreach across Instagram, Facebook Messenger, and WhatsApp from DeepSeek Harness. Review customer context, prepare personalized messages, and send through connected 3Chat channels after your confirmation. When customers reply, your configured 3Chat Agent can continue the conversation 24/7, answer questions, handle objections, and guide the next step or hand off to a person. Access and actions follow your organization’s 3Chat permissions.
 
@@ -39,7 +39,7 @@ These demonstrate discovery, drafting, and sending. Revise a draft before sendin
 
 Use the official 0.2.1-rc.2 or newer version of [**DeepSeek Harness**](https://www.deepseek.com/harness/) and a **3Chat organization account** with customer access and channel sending permissions.
 
-1. Prepare your workspace and connect channels at [3Chat Global](https://3chat.ai). For autonomous reception, configure the channel’s Agent, knowledge, and human handoff rules.
+1. Prepare your workspace and connect channels at [3Chat Global](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin). For autonomous reception, configure the channel’s Agent, knowledge, and human handoff rules.
 2. Open DSH **Plugins → Add plugin**, paste the [full repository URL](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin), then install and enable it:
 
    ```text
