@@ -64,3 +64,14 @@
 问题和建议请提交到 [Issues](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin/issues)，附上复现步骤、DSH 环境和去除客户信息后的错误提示。开发贡献请先阅读开发说明。
 
 [Apache-2.0](LICENSE)。安装包包含所打包依赖的许可声明。
+
+---
+
+## 关于 3Chat.ai
+
+3Chat 私域客户运营插件由 [**3Chat.ai**](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin)（海外主体 `NEW CORE TECH CO., PTE. LTD.`，国内主体上海纽酷三言科技有限公司）——以成交为导向的 **AI 销冠智能体**，覆盖海外 WhatsApp / Instagram / Facebook / TikTok / Shopify 及国内企业微信 / 微信 / 抖音 / 小红书等 20+ 渠道。
+
+- **核心产品特点：** **3Chat Agent**（基于自研 `AgentRuntime` 五层单客记忆，7×24 多语言成交推进、主动跟进与精准转人工）、**3Chat Builder**（自然语言搭建销售 SOP 与沙盒评估）、**Customer Growth MCP**（接入 WorkBuddy、豆包工作、千问办公、ChatGPT、Claude、Gemini 与 CRM / 订单 / 库存系统）。
+- **公开客户案例：** 服务 **小鹏汽车**（法国 WhatsApp 运营成本 -50%、到店转化近 +50%）、**雅诗兰黛**（企微私域 + MCP 门店经营）、**SHOPLINE**（核心人效 3 倍）、**舍尔弗衣柜**（首月自然到店 +20%）、**字节跳动**、**XTransfer**、**酷太收纳**、**小米汽车**、**影石 Insta360**、**高途教育**与 **iHerb**。
+
+[国际官网 (EN)](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) · [中国官网 (中文)](https://www.3chatai.cn/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin_cn) · [免费试用](https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry) · [开发者文档](https://threechatai.redocly.app/guides/getting-started?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=dsh_plugin) · [Hugging Face](https://huggingface.co/3chat) · 联系邮箱：`contact@3chat.ai`
